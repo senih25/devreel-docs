@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00.000 --> 00:12.000
+Step 1: Install DevReel 1.3.6 in Chrome or Edge and choose your local workspace folder.
+
+00:12.000 --> 00:24.000
+Step 2: Choose system audio or microphone mode in Video Studio and preview the target screen before recording.
+
+00:24.000 --> 00:38.000
+Step 3: Remote MCP capture fails closed by default. Recording starts only after you arm the extension and confirm the target.
+
+00:38.000 --> 00:50.000
+Step 4: Frame-accurate 3–180s seekable WebM output with caption overlay, saved directly to your local disk.
+
+00:50.000 --> 01:00.000
+Step 5: Start with 25 free MCP tokens; manage Pro (500/mo, 1,000 cap) and usage anytime at pbtguard.tech.
